@@ -1,0 +1,12 @@
+name: bsm_app_4
+title: bsm_app_4
+username: gitaugeorge
+account: gitaugeorge
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17555325
+bundleId: 12182845
+url: https://gitaugeorge.shinyapps.io/bsm_app_4/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
