@@ -2,3 +2,9 @@
 .Rhistory
 .RData
 .Ruserdata
+
+# Shinyapps deployment metadata (auto-generated — not needed in repo)
+rsconnect/
+
+# Generated outputs
+*.html
